@@ -43,4 +43,10 @@ Then open http://localhost:3000.
 
 To build it for hosting: `npm run build`, then `npm start`.
 
+## Licence
+
+Krugerrand Tracker is free software: you can use, share and change it under the terms of the **GNU General Public License v3 or later**. See [LICENSE](LICENSE). If you share a changed version, you share its source code too.
+
+It comes with **no warranty**, as the licence explains.
+
 Made by RenaudWay Corp, with Google AI Studio.
