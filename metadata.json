@@ -1,0 +1,6 @@
+{
+  "name": "Krugerrand Value Tracker",
+  "description": "Live Krugerrand gold tracker featuring AI Studio styled motion graphics, smooth timeframe transitions, multi-currency conversion, and AI market analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
